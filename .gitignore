@@ -1,0 +1,23 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+dr_env/
+.venv/
+
+# Jupyter and editor artifacts
+.ipynb_checkpoints/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large local artifacts
+diabetic-retinopathy-balanced.zip
+data/content/
+models/dr_cnn.h5
+models/dr_cnn_baseline.h5
